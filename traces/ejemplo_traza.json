@@ -1,0 +1,170 @@
+[
+  {
+    "thread_id": "cliente-102-sesion-1",
+    "pregunta": "¿Cuántos pedidos tuvo el cliente 102 y cuál fue el total?",
+    "mensajes": [
+      {
+        "tipo": "HumanMessage",
+        "contenido": "¿Cuántos pedidos tuvo el cliente 102 y cuál fue el total?"
+      },
+      {
+        "tipo": "AIMessage",
+        "contenido": "",
+        "tool_calls": [
+          {
+            "nombre": "buscar_pedidos",
+            "argumentos": {
+              "cliente_id": 102
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "ToolMessage",
+        "contenido": "{\"pedidos\": 3, \"total\": 14500, \"detalle\": [{\"pedido_id\": 4001, \"fecha\": \"2026-03-05\", \"monto\": 5000}, {\"pedido_id\": 4002, \"fecha\": \"2026-05-18\", \"monto\": 4500}, {\"pedido_id\": 4003, \"fecha\": \"2026-07-30\", \"monto\": 5000}]}",
+        "herramienta": "buscar_pedidos"
+      },
+      {
+        "tipo": "AIMessage",
+        "contenido": "El cliente 102 tuvo un total de 3 pedidos, con un monto total de 14,500."
+      }
+    ]
+  },
+  {
+    "thread_id": "cliente-102-sesion-1",
+    "pregunta": "¿Y qué productos incluyó el último?",
+    "mensajes": [
+      {
+        "tipo": "HumanMessage",
+        "contenido": "¿Cuántos pedidos tuvo el cliente 102 y cuál fue el total?"
+      },
+      {
+        "tipo": "AIMessage",
+        "contenido": "",
+        "tool_calls": [
+          {
+            "nombre": "buscar_pedidos",
+            "argumentos": {
+              "cliente_id": 102
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "ToolMessage",
+        "contenido": "{\"pedidos\": 3, \"total\": 14500, \"detalle\": [{\"pedido_id\": 4001, \"fecha\": \"2026-03-05\", \"monto\": 5000}, {\"pedido_id\": 4002, \"fecha\": \"2026-05-18\", \"monto\": 4500}, {\"pedido_id\": 4003, \"fecha\": \"2026-07-30\", \"monto\": 5000}]}",
+        "herramienta": "buscar_pedidos"
+      },
+      {
+        "tipo": "AIMessage",
+        "contenido": "El cliente 102 tuvo un total de 3 pedidos, con un monto total de 14,500."
+      },
+      {
+        "tipo": "HumanMessage",
+        "contenido": "¿Y qué productos incluyó el último?"
+      },
+      {
+        "tipo": "AIMessage",
+        "contenido": "",
+        "tool_calls": [
+          {
+            "nombre": "buscar_detalle_pedido",
+            "argumentos": {
+              "pedido_id": 4003
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "ToolMessage",
+        "contenido": "{\"pedido_id\": 4003, \"cliente_id\": 102, \"fecha\": \"2026-07-30\", \"monto\": 5000, \"productos\": [\"Escritorio\", \"Lámpara LED\"]}",
+        "herramienta": "buscar_detalle_pedido"
+      },
+      {
+        "tipo": "AIMessage",
+        "contenido": "El último pedido del cliente 102, realizado el 30 de julio de 2026, incluyó los siguientes productos: \"Escritorio\" y \"Lámpara LED\"."
+      }
+    ]
+  },
+  {
+    "thread_id": "cliente-102-sesion-1",
+    "pregunta": "¿Cuántos pedidos tiene el cliente 999?",
+    "mensajes": [
+      {
+        "tipo": "HumanMessage",
+        "contenido": "¿Cuántos pedidos tuvo el cliente 102 y cuál fue el total?"
+      },
+      {
+        "tipo": "AIMessage",
+        "contenido": "",
+        "tool_calls": [
+          {
+            "nombre": "buscar_pedidos",
+            "argumentos": {
+              "cliente_id": 102
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "ToolMessage",
+        "contenido": "{\"pedidos\": 3, \"total\": 14500, \"detalle\": [{\"pedido_id\": 4001, \"fecha\": \"2026-03-05\", \"monto\": 5000}, {\"pedido_id\": 4002, \"fecha\": \"2026-05-18\", \"monto\": 4500}, {\"pedido_id\": 4003, \"fecha\": \"2026-07-30\", \"monto\": 5000}]}",
+        "herramienta": "buscar_pedidos"
+      },
+      {
+        "tipo": "AIMessage",
+        "contenido": "El cliente 102 tuvo un total de 3 pedidos, con un monto total de 14,500."
+      },
+      {
+        "tipo": "HumanMessage",
+        "contenido": "¿Y qué productos incluyó el último?"
+      },
+      {
+        "tipo": "AIMessage",
+        "contenido": "",
+        "tool_calls": [
+          {
+            "nombre": "buscar_detalle_pedido",
+            "argumentos": {
+              "pedido_id": 4003
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "ToolMessage",
+        "contenido": "{\"pedido_id\": 4003, \"cliente_id\": 102, \"fecha\": \"2026-07-30\", \"monto\": 5000, \"productos\": [\"Escritorio\", \"Lámpara LED\"]}",
+        "herramienta": "buscar_detalle_pedido"
+      },
+      {
+        "tipo": "AIMessage",
+        "contenido": "El último pedido del cliente 102, realizado el 30 de julio de 2026, incluyó los siguientes productos: \"Escritorio\" y \"Lámpara LED\"."
+      },
+      {
+        "tipo": "HumanMessage",
+        "contenido": "¿Cuántos pedidos tiene el cliente 999?"
+      },
+      {
+        "tipo": "AIMessage",
+        "contenido": "",
+        "tool_calls": [
+          {
+            "nombre": "buscar_pedidos",
+            "argumentos": {
+              "cliente_id": 999
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "ToolMessage",
+        "contenido": "{\"error\": \"No se encontró el cliente 999.\", \"clientes_validos\": [101, 102]}",
+        "herramienta": "buscar_pedidos"
+      },
+      {
+        "tipo": "AIMessage",
+        "contenido": "No se encontró el cliente 999. ¿Podrías verificar el ID del cliente? Los clientes válidos son 101 y 102."
+      }
+    ]
+  }
+]
